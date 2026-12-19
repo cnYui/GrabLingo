@@ -1,0 +1,17 @@
+{
+  "name": "grablingo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "拿捏英语 (GrabLingo): 面向中国英语学习者的 Rokid Glasses 多邻国式实景动手闯关 AIUI 智能体（原过审策划案《听懂了就动手》正式升级版）。",
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "sounds": "python tools/make_sounds.py",
+    "build:agent": "node tools/build_agent.mjs",
+    "validate": "python C:/Users/yui/.claude/skills/rokid-aiui-agent/scripts/validate_aiui_project.py agent --repository-root . --target-version 0.17.0 --strict",
+    "inventory": "python C:/Users/yui/.claude/skills/rokid-aiui-agent/scripts/inventory_aiui_capabilities.py agent --repository-root . --target-version 0.17.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

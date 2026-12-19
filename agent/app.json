@@ -1,0 +1,7 @@
+{
+  "pages": ["pages/quest/index"],
+  "permissions": ["CAMERA", "RECORD_AUDIO"],
+  "window": {
+    "navigationBarTitleText": "拿捏英语"
+  }
+}

@@ -1,0 +1,1 @@
+{"schemaVersion":1,"scopeClosed":true,"claims":[{"family":"input.voice.unknown","surface":"App","description":"Spoken English learning requests open pages/quest/index with optional mode, scene, and demo parameters"},{"family":"page.route","surface":"App","description":"The Agent host opens pages/quest/index for real-world English quest rounds"}]}
